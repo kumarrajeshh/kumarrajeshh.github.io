@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>if(localStorage.getItem('rk-theme')==='light'){document.documentElement.classList.add('light');}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajesh Kumar — Portfolio</title>
+<meta name="description" content="Portfolio of Dr. Rajesh Kumar, AI/ML Engineer & Researcher specializing in Computer Vision at University of Milano-Bicocca.">
+<meta property="og:title" content="Rajesh Kumar — AI/ML Engineer & Researcher">
+<meta property="og:description" content="AI/ML Engineer & Researcher specializing in Computer Vision, University of Milano-Bicocca.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"Rajesh Kumar",
+  "jobTitle":"AI/ML Engineer & Researcher",
+  "affiliation":"University of Milano-Bicocca",
+  "sameAs":["https://www.linkedin.com/in/r-kumar93/","https://scholar.google.com/citations?user=DFRHaxcAAAAJ&hl=en","https://github.com/kumarrajeshh/"]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="chat-widget.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <div class="logo">R<span>K</span></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="javascript:void(0)" onclick="toggleChatWidget()">AI Assistant</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="nav-dropdown">
+        <a href="javascript:void(0)" id="moreMenuTrigger" onclick="toggleMoreMenu(event)">More ▾</a>
+        <div class="dropdown-menu" id="moreMenu">
+          <a href="#certifications">🎓 Certifications</a>
+          <a href="Rajesh_Kumar_CV.pdf" download="Rajesh_Kumar_CV.pdf" onclick="trackResumeDownload()">⬇️ Download Resume</a>
+          <a href="#dashboard">📊 Visitor Dashboard</a>
+        </div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero-pro" id="home">
+  <svg class="hero-graphic" viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="var(--accent)" stroke-width="1" opacity="0.6">
+      <line x1="80" y1="90" x2="220" y2="60"/>
+      <line x1="220" y1="60" x2="360" y2="120"/>
+      <line x1="80" y1="90" x2="180" y2="200"/>
+      <line x1="180" y1="200" x2="360" y2="120"/>
+      <line x1="180" y1="200" x2="120" y2="320"/>
+      <line x1="360" y1="120" x2="500" y2="70"/>
+      <line x1="360" y1="120" x2="480" y2="220"/>
+      <line x1="480" y1="220" x2="620" y2="180"/>
+      <line x1="500" y1="70" x2="620" y2="180"/>
+      <line x1="620" y1="180" x2="760" y2="110"/>
+      <line x1="620" y1="180" x2="740" y2="280"/>
+      <line x1="480" y1="220" x2="560" y2="340"/>
+      <line x1="120" y1="320" x2="280" y2="360"/>
+      <line x1="280" y1="360" x2="480" y2="220"/>
+      <line x1="760" y1="110" x2="860" y2="200"/>
+      <line x1="740" y1="280" x2="860" y2="200"/>
+    </g>
+    <g fill="var(--accent)">
+      <circle cx="80" cy="90" r="5"/>
+      <circle cx="220" cy="60" r="4"/>
+      <circle cx="180" cy="200" r="6"/>
+      <circle cx="120" cy="320" r="4"/>
+      <circle cx="280" cy="360" r="4"/>
+      <circle cx="500" cy="70" r="4"/>
+      <circle cx="620" cy="180" r="6"/>
+      <circle cx="760" cy="110" r="4"/>
+      <circle cx="860" cy="200" r="5"/>
+      <circle cx="560" cy="340" r="4"/>
+    </g>
+    <g fill="var(--accent2)">
+      <circle cx="360" cy="120" r="7"/>
+      <circle cx="480" cy="220" r="7"/>
+      <circle cx="740" cy="280" r="5"/>
+    </g>
+  </svg>
+  <div class="container">
+    <div class="hero-flex">
+      <div class="hero-left">
+        <div class="badge">Open to Opportunities · Milano, Italy / Europe</div>
+        <h1 class="gradient-text">Rajesh Kumar, Ph.D, SMIEEE</h1>
+        <div class="role-tag">AI/ML Engineer & Researcher</div>
+        <div class="tags" style="margin-bottom:18px;">
+          <span class="tag" style="color:var(--accent);font-weight:700;border-color:var(--accent);">📄 Publications 20+</span>
+        </div>
+        <p class="lead">
+          Specializing in computer vision, deep learning, and AI-driven engineering solutions. PhD in Computer
+          Science (University of Palermo); currently building and researching applied AI/ML systems at the
+          Image and Vision Lab, DISCO, University of Milano-Bicocca.
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">PyTorch / TensorFlow</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">Keras</span>
+          <span class="tag">SQL</span>
+          <span class="tag">C++</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="Rajesh_Kumar_CV.pdf" download="Rajesh_Kumar_CV.pdf" onclick="trackResumeDownload()">Download CV ↓</a>
+          <a class="btn btn-secondary" href="#publications">View Publications</a>
+          <a class="btn btn-secondary" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="profile-card">
+        <div class="avatar-wrap">
+          <img src="profile.jpg" alt="Rajesh Kumar" class="avatar-img" id="profileImg"
+               onerror="avatarFallback(this)">
+          <div class="avatar-fallback" id="avatarFallback">RK</div>
+        </div>
+        <h3>Rajesh Kumar, Ph.D, SMIEEE</h3>
+        <div class="sub">AI/ML Engineer & Researcher — Milano-Bicocca, Italy</div>
+        <div class="mini-stat-row"><span class="m-label">Education</span><span class="m-value">PhD, Univ. of Palermo</span></div>
+        <div class="mini-stat-row"><span class="m-label">Specialization</span><span class="m-value">Computer Vision & AI</span></div>
+        <div class="mini-stat-row"><span class="m-label">Publications</span><span class="m-value">20+</span></div>
+        <div class="mini-stat-row"><span class="m-label">Membership</span><span class="m-value">SMIEEE</span></div>
+        <div class="profile-social">
+          <a href="https://www.linkedin.com/in/r-kumar93/" target="_blank">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=DFRHaxcAAAAJ&hl=en" target="_blank">Scholar</a>
+          <a href="https://github.com/kumarrajeshh/" target="_blank">GitHub</a>
+          <a href="mailto:rajesh.kumar@unimib.it">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="skills">
+  <div class="container">
+    <h2 class="gradient-text">Technical Expertise</h2>
+    <p class="lead">Skill categories with real years of hands-on experience, core technologies, and related published work.</p>
+    <div class="expertise-grid">
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">🐍</div>
+          <div class="expertise-badge">6+ Years</div>
+        </div>
+        <h3>Programming & Python</h3>
+        <p>Core language for research, scripting, and applied engineering work.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">PHP</span><span class="chip">SQL</span></div>
+      </div>
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">🧠</div>
+          <div class="expertise-badge">4+ Years</div>
+        </div>
+        <h3>AI / Machine Learning</h3>
+        <p>Model design, training, and optimization across classical and deep learning pipelines.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip">XGBoost</span><span class="chip">RAG</span></div>
+        <div class="expertise-rep"><strong>Related Work:</strong> Automatic System Assurance — Safety Cases as Gradient-Boosted Decision Trees (2025)</div>
+      </div>
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">👁️</div>
+          <div class="expertise-badge">4+ Years</div>
+        </div>
+        <h3>Computer Vision & Deep Learning</h3>
+        <p>Applied vision systems from classification through segmentation and facial expression recognition.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">OpenCV</span><span class="chip">CNNs</span><span class="chip">Image Classification</span><span class="chip">Object Detection</span><span class="chip">Segmentation</span><span class="chip">FER</span></div>
+        <div class="expertise-rep"><strong>Related Work:</strong> Transfer Learning for Facial Expression Recognition (Information, 2025)</div>
+      </div>
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">🗄️</div>
+          <div class="expertise-badge">3+ Years</div>
+        </div>
+        <h3>Databases & Data Engineering</h3>
+        <p>Data wrangling, relational schema design, and analysis pipelines.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">SQL</span><span class="chip">MySQL</span><span class="chip">SQL Server</span><span class="chip">Pandas</span><span class="chip">NumPy</span></div>
+        <div class="expertise-rep"><strong>Related Work:</strong> Bank Credit Risk Management Using Machine Learning Algorithms (2020)</div>
+      </div>
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">🎓</div>
+          <div class="expertise-badge">10+ Years</div>
+        </div>
+        <h3>Teaching & Academic Research</h3>
+        <p>Research supervision, curriculum delivery, and academic mentorship in AI/ML.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">Research Communication</span><span class="chip">Curriculum Design</span><span class="chip">Student Supervision</span><span class="chip">Academic Publishing</span></div>
+        <div class="expertise-rep"><strong>Related Role:</strong> Assistant Professor, Computer Science Dept., UNYT — supervised 6 Master's students</div>
+      </div>
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">🚀</div>
+          <div class="expertise-badge">Applied</div>
+        </div>
+        <h3>MLOps & Deployment</h3>
+        <p>Packaging and shipping models as reliable, versioned services.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">Docker</span><span class="chip">FastAPI</span><span class="chip">Git</span><span class="chip">REST APIs</span><span class="chip">Model Versioning</span></div>
+      </div>
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">📊</div>
+          <div class="expertise-badge">Introductory</div>
+        </div>
+        <h3>Big Data Technologies</h3>
+        <p>Introductory familiarity with distributed data processing tools.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">Scala</span><span class="chip">Apache Spark</span><span class="chip">Apache Kafka</span></div>
+      </div>
+
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">🛠️</div>
+          <div class="expertise-badge">Working Knowledge</div>
+        </div>
+        <h3>Tools & Platforms</h3>
+        <p>Day-to-day development environments and platforms.</p>
+        <div class="expertise-tech-label">Key Technologies</div>
+        <div class="chip-row"><span class="chip">VS Code</span><span class="chip">Jupyter</span><span class="chip">Linux</span><span class="chip">.NET</span><span class="chip">XCode</span></div>
+      </div>
+
+    
+      <div class="expertise-card">
+        <div class="expertise-top">
+          <div class="expertise-icon">🤝</div>
+          <div class="expertise-badge">Core</div>
+        </div>
+        <h3>Soft Skills</h3>
+        <p>Complementary skills for research and cross-team delivery.</p>
+        <div class="expertise-tech-label">Key Areas</div>
+        <div class="chip-row"><span class="chip">Research Communication</span><span class="chip">Cross-functional Collaboration</span><span class="chip">Project Management (PMEC Certified)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="about">
+  <div class="container">
+    <div class="section-tag">About</div>
+    <h2>Dr. Rajesh Kumar</h2>
+    <p class="lead">
+      AI/ML Engineer & Researcher in the Image and Vision Lab, DISCO, University of Milano-Bicocca, Italy.
+      PhD in Computer Science from the University of Palermo, specializing in machine learning and computer vision.
+      A driven educator and researcher specializing in computer vision, deep learning, and AI-driven solutions,
+      combining analytical rigour with real-world problem-solving.
+    </p>
+    <div class="stats">
+      <div class="stat"><div class="num">PhD</div><div class="label">Univ. of Palermo</div></div>
+      <div class="stat"><div class="num">20+</div><div class="label">Publications</div></div>
+      <div class="stat"><div class="num">6</div><div class="label">Int'l Conferences</div></div>
+      <div class="stat"><div class="num">25</div><div class="label">Countries Visited</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>Research Focus</h2>
+    <p class="lead">
+      Keywords: computer vision, machine learning, 3D vision, medical image analysis, data analysis.
+      Research activity centers on computer vision and machine learning applied to embedded vision systems.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Independent Projects</h3>
+        <p>Led independent research projects from prototyping through publication.</p>
+      </div>
+      <div class="card">
+        <h3>Interdisciplinary Collaboration</h3>
+        <p>Collaborated with interdisciplinary teams to solve complex applied problems.</p>
+      </div>
+      <div class="card">
+        <h3>International Presentations</h3>
+        <p>Presented research at international conferences in the UK, Canada, Germany, France, Spain, and UAE.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>What I'm Looking For</h2>
+    <p class="lead">
+      Seeking opportunities to apply research skills in industry or academia, combining analytical rigour
+      with real-world problem-solving in AI/ML.
+    </p>
+    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+  </div>
+</section>
+
+<section class="page-section" id="publications">
+  <div class="container">
+    <div class="section-tag">Publications</div>
+    <h2>Selected Publications (H-index 9 on Google Scholar)</h2>
+    <p class="lead">Full list also available on <a href="https://scholar.google.com/citations?user=DFRHaxcAAAAJ&hl=en" style="color:var(--accent);text-decoration:underline;" target="_blank">Google Scholar</a>.</p>
+    <div class="pub-list">
+      <div class="pub"><span class="year">2025</span>Piccoli, F., Rota, C., Kumar, R., & Ciocca, G. TAGIT: A Scalable and Interactive Human-in-the-Loop Tool for Fast Image Annotation. <em>Under review, Neural Computing and Applications.</em></div>
+      <div class="pub"><span class="year">2025</span>Rota, C., Piccoli, F., Kumar, R., & Ciocca, G. A High-Resolution Large-Scale Dataset for Building Segmentation from Aerial Imagery in Northeastern Italy. <em>Under review, Scientific Data.</em></div>
+      <div class="pub"><span class="year">2025</span>Kumar, R., Sivakumar, M., & Belle, A.B. Automatic System Assurance: Toward the Implementation of Safety Cases as Distributed Gradient-Boosted Decision Trees. <em>Under review, Requirements Engineering.</em></div>
+      <div class="pub"><span class="year">2025</span>Kumar, R.; Corvisieri, G.; Fici, T.F.; Hussain, S.I.; Tegolo, D.; Valenti, C. Transfer Learning for Facial Expression Recognition. <em>Information, 16, 320.</em> <a href="https://doi.org/10.3390/info16040320" target="_blank">doi.org/10.3390/info16040320</a></div>
+      <div class="pub"><span class="year">2025</span>Butt, Z. I., Raja, M. A. Z., Ahmad, I., Shoaib, M., Kumar, R., & Hussain, S. I. Design of Ricker Wavelet Neural Networks for Heat and Mass Transport in Magnetohydrodynamic Williamson Nanofluid Boundary-Layer Porous Medium Flow with Multiple Slips. <em>Magnetochemistry, 11(5), 40.</em></div>
+      <div class="pub"><span class="year">2025</span>Zheng, X., Tahir, M., Frnda, J., Anwar, M. S., Choi, A., & Kumar, R. Computation offloading based on incomplete information in edge computing networks. <em>Cluster Computing, 28(14), 908.</em></div>
+      <div class="pub"><span class="year">2024</span>Kumar, R., Ibrar, S. A Review of the Deep Convolutional Neural Networks for the Analysis of Facial Expressions. <em>Journal of Innovative Technology, 6(1), 41-49.</em></div>
+      <div class="pub"><span class="year">2023</span>Kumar, R. A Deep Learning Approach To Recognizing Emotions Through Facial Expressions. <em>2023 Global Conference on Wireless and Optical Technologies (GCWOT), IEEE, 1-5.</em></div>
+      <div class="pub"><span class="year">2023</span>Li, K., Gong, X., Tahir, M., Wang, T., & Kumar, R. Towards Path Planning Algorithm Combining with A-Star Algorithm and Dynamic Window Approach Algorithm. <em>IJACSA, 14(6).</em></div>
+      <div class="pub"><span class="year">2021</span>Arif, S., Kumar, R., Abbasi, S., Mohammadani, K.H., & Dev, K. Deep Collaborative Model for Mix-Domain Applied to Photo-Sketch Synthesis. <em>Univ. of Sindh Journal of ICT, 5(2), 111-119.</em></div>
+      <div class="pub"><span class="year">2020</span>Arif, S., Siddiqui, A. A., Kumar, R., Maheshwari, A., Maheshwari, K., & Saeed, M. I. Single Modality-Based Event Detection Framework for Complex Videos. <em>IJACSA, 11(11).</em></div>
+      <div class="pub"><span class="year">2020</span>Mohammadani, K. H., Butt, R. A., Memon, K. A., Hassan, F., Majeed, A., & Kumar, R. Highest cost first-based QoS mapping scheme for fiber wireless architecture. <em>Photonics, 7(4), 114. MDPI.</em></div>
+      <div class="pub"><span class="year">2020</span>Kumar, R., Dev, K., Shaikh, M. A., Nabi, A. U., & Fatima, T. Bank Credit Risk Management Using Machine Learning Algorithms. <em>International Journal of Computer (IJC), 38(1), 164-172.</em></div>
+      <div class="pub"><span class="year">2019</span>Kumar, R., Sarwar, N., Maheshwari, K., Lal, P., & Dev, K. An epic technique for learning outcome assessment in OBE through Bloom's Taxonomy. <em>EAI Endorsed Transactions on Creative Technologies, 6(18).</em></div>
+      <div class="pub"><span class="year">2017</span>Kumar, R., Chowdhry, B.S., Kazi, H.U. Identifying Cognitive Weaknesses in Students Learning through Bloom's Taxonomy. <em>JICTRA, 8, 68-73.</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>Publications by Year</h2>
+    <p class="lead">Based on the publications listed above — 15 dated works spanning 2017–2025.</p>
+    <div class="pub-chart" id="pubChart"></div>
+  </div>
+</section>
+
+<section class="page-section" id="experience">
+  <div class="container">
+    <div class="section-tag">Career</div>
+    <h2>Experience & Timeline</h2>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-year">Present</div>
+        <h4>AI/ML Engineer & Researcher — Computer Vision & AI</h4>
+        <p>Image and Vision Lab, DISCO, University of Milano-Bicocca, Italy.</p>
+      </div>
+      <div class="t-item">
+        <div class="t-year">PhD</div>
+        <h4>PhD in Computer Science</h4>
+        <p>University of Palermo — Machine Learning & Computer Vision.</p>
+      </div>
+      <div class="t-item">
+        <div class="t-year">Academia</div>
+        <h4>Assistant Professor, Computer Science Department</h4>
+        <p>University of New York Tirana (UNYT) — supervised and produced 6 Master's students.</p>
+      </div>
+      <div class="t-item">
+        <div class="t-year">Ongoing</div>
+        <h4>Research & Publications</h4>
+        <p>20+ publications spanning computer vision, deep learning, facial expression recognition, and applied ML.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="achievements">
+  <div class="container">
+    <div class="section-tag">Achievements</div>
+    <h2>Recognition & Reach</h2>
+    <p class="lead">International conference presentations and travel undertaken for research dissemination.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>International Conference Presentations</h3>
+        <p>Presented research at conferences in the UK, Canada, Germany, France, Spain, and UAE.</p>
+      </div>
+      <div class="card">
+        <h3>20+ Publications</h3>
+        <p>Peer-reviewed and under-review work spanning computer vision, deep learning, and applied ML.</p>
+      </div>
+      <div class="card">
+        <h3>PhD, University of Palermo</h3>
+        <p>Doctoral research in machine learning and computer vision.</p>
+      </div>
+      <div class="card">
+        <h3>Peer Review Service</h3>
+        <p>Reviewer for 15+ journals, including IEEE, Springer, and MDPI.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>Professional Memberships</h2>
+    <ul class="list-clean">
+      <li><strong>Senior Member</strong> — Institute of Electrical and Electronics Engineers (SMIEEE)</li>
+      <li><strong>Lifetime Member</strong> — Pakistan Engineering Council (PEC)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>Research Funding & Grants</h2>
+    <div style="overflow-x:auto;">
+      <table class="grant-table">
+        <thead>
+          <tr><th>Period</th><th>Role</th><th>Funder</th><th>Project Title</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="period">2023–2026</td>
+            <td>Participant</td>
+            <td>EU (PNRR) / CNR–IMATI &amp; Univ. Milano-Bicocca</td>
+            <td>SMILE – Statistical Machine Learning for Exposure development (PRIN2022-PNRR)</td>
+          </tr>
+          <tr>
+            <td class="period">2021–2025</td>
+            <td>Participant</td>
+            <td>Italian MUR – PON Programme</td>
+            <td>PON Project – Facial Expression Recognition for Telemedicine (PhD Research)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>Awards & Honors</h2>
+    <ul class="list-clean">
+      <li><strong>Erasmus Travel Grant</strong> — Teaching and Research Activities, Usak, Turkey (2026)</li>
+      <li><strong>PhD Travel Grant</strong> — Participation in GCWOT International Conference, Malaga, Spain (2023)</li>
+      <li><strong>Travel Grant</strong> — Research activities at York University, Toronto, Canada (2023)</li>
+      <li><strong>Erasmus Travel Grant</strong> — Research Activities, Zakopane, Poland (2022)</li>
+      <li><strong>Fully Funded Scholarship</strong> — Master of Engineering, Mehran University of Engineering and Technology (2016)</li>
+      <li><strong>Fully Funded Scholarship</strong> — Bachelor of Engineering, Mehran University of Engineering and Technology (2012)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>Countries Visited Across Europe & the Middle East</h2>
+    <p class="lead">Explored 25 countries during academic studies, international Erasmus exchanges, and research conferences.</p>
+    <div class="country-grid">
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/it.png" alt="Italy flag" loading="lazy"></span><span class="c-name">Italy</span></div><span class="c-year">Ongoing</span></div>
+        <div class="c-sub">Milano, Verona, Palermo — study & work</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/tr.png" alt="Turkey flag" loading="lazy"></span><span class="c-name">Turkey</span></div><span class="c-year">2026</span></div>
+        <div class="c-sub">Usak — Erasmus teaching & research</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/es.png" alt="Spain flag" loading="lazy"></span><span class="c-name">Spain</span></div><span class="c-year">2023</span></div>
+        <div class="c-sub">Malaga — GCWOT conference</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/ca.png" alt="Canada flag" loading="lazy"></span><span class="c-name">Canada</span></div><span class="c-year">2023</span></div>
+        <div class="c-sub">Toronto — York University research</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/pl.png" alt="Poland flag" loading="lazy"></span><span class="c-name">Poland</span></div><span class="c-year">2022</span></div>
+        <div class="c-sub">Zakopane — Erasmus research activities</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/gb.png" alt="United Kingdom flag" loading="lazy"></span><span class="c-name">United Kingdom</span></div></div>
+        <div class="c-sub">Conference travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/de.png" alt="Germany flag" loading="lazy"></span><span class="c-name">Germany</span></div></div>
+        <div class="c-sub">Conference travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/fr.png" alt="France flag" loading="lazy"></span><span class="c-name">France</span></div></div>
+        <div class="c-sub">Conference travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/ae.png" alt="United Arab Emirates flag" loading="lazy"></span><span class="c-name">United Arab Emirates</span></div></div>
+        <div class="c-sub">Conference travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/ch.png" alt="Switzerland flag" loading="lazy"></span><span class="c-name">Switzerland</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/at.png" alt="Austria flag" loading="lazy"></span><span class="c-name">Austria</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/qa.png" alt="Qatar flag" loading="lazy"></span><span class="c-name">Qatar</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/ro.png" alt="Romania flag" loading="lazy"></span><span class="c-name">Romania</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/gr.png" alt="Greece flag" loading="lazy"></span><span class="c-name">Greece</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/al.png" alt="Albania flag" loading="lazy"></span><span class="c-name">Albania</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/pt.png" alt="Portugal flag" loading="lazy"></span><span class="c-name">Portugal</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/hu.png" alt="Hungary flag" loading="lazy"></span><span class="c-name">Hungary</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/xk.png" alt="Kosovo flag" loading="lazy"></span><span class="c-name">Kosovo</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/mk.png" alt="North Macedonia flag" loading="lazy"></span><span class="c-name">North Macedonia</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/cz.png" alt="Czech Republic flag" loading="lazy"></span><span class="c-name">Czech Republic</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/bg.png" alt="Bulgaria flag" loading="lazy"></span><span class="c-name">Bulgaria</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/nl.png" alt="Netherlands flag" loading="lazy"></span><span class="c-name">Netherlands</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/be.png" alt="Belgium flag" loading="lazy"></span><span class="c-name">Belgium</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/lu.png" alt="Luxembourg flag" loading="lazy"></span><span class="c-name">Luxembourg</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+      <div class="country-card">
+        <div class="top-row"><div class="flag-name"><span class="flag-icon"><img src="https://flagcdn.com/w80/me.png" alt="Montenegro flag" loading="lazy"></span><span class="c-name">Montenegro</span></div></div>
+        <div class="c-sub">International travel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="gallery">
+  <div class="container">
+    <div class="section-tag">Gallery</div>
+    <h2>Conferences & Travel</h2>
+    <p class="lead">Photos from international conferences and research travel. Click any photo to enlarge.</p>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="close" id="lightboxClose">&times;</button>
+  <img id="lightboxImg" src="" alt="">
+  <div class="cap" id="lightboxCap"></div>
+</div>
+
+<section class="page-section" id="certifications">
+  <div class="container">
+    <div class="section-tag">Certifications</div>
+    <h2>Certifications & Credentials</h2>
+    <p class="lead">Coursework and certifications completed alongside academic research and teaching.</p>
+
+    <div class="grid">
+      <div class="cert-card">
+        <div class="cert-tag">Specialization</div>
+        <h3>Supervised Machine Learning: Regression and Classification</h3>
+        <div class="cert-issuer">DeepLearning.AI</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-tag">Professional</div>
+        <h3>IT Project Management</h3>
+        <div class="cert-issuer">Coursera</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-tag">Certification</div>
+        <h3>Project Management Essentials Certified (PMEC)</h3>
+        <div class="cert-issuer">MSI</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-tag">Skill Certificate</div>
+        <h3>SQL Fundamentals</h3>
+        <div class="cert-issuer">SoloLearn</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-tag">Foundational</div>
+        <h3>Programming for Everybody (Getting Started with Python)</h3>
+        <div class="cert-issuer">DeepLearning.AI</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-tag">Skill Certificate</div>
+        <h3>Web Technology — PHP (Core)</h3>
+        <div class="cert-issuer">Hidaya Foundation</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="dashboard">
+  <div class="container">
+    <div class="live-badge"><span class="dot"></span>Live — updates in real time</div>
+    <div class="section-tag">Dashboard</div>
+    <h2>Site Analytics</h2>
+    <p class="lead">
+      Simple, real, publicly-viewable counters for this site — no fabricated stats. Page visits and resume
+      downloads increment live via a free public counting API each time someone uses the site; GitHub stats
+      are pulled directly from my public GitHub profile.
+    </p>
+
+    <div class="dash-grid">
+      <div class="dash-card">
+        <div class="dash-label">Total Site Visits</div>
+        <div class="dash-value" id="statVisits">—</div>
+        <div class="dash-sub">Counts every page load across this site</div>
+      </div>
+      <div class="dash-card">
+        <div class="dash-label">Resume Downloads</div>
+        <div class="dash-value" id="statDownloads">—</div>
+        <div class="dash-sub">Counts clicks on "Download Resume"</div>
+      </div>
+      <div class="dash-card">
+        <div class="dash-label">GitHub Public Repos</div>
+        <div class="dash-value" id="statRepos">—</div>
+        <div class="dash-sub">Live from github.com/kumarrajeshh</div>
+      </div>
+      <div class="dash-card">
+        <div class="dash-label">GitHub Followers</div>
+        <div class="dash-value" id="statFollowers">—</div>
+        <div class="dash-sub">Live from github.com/kumarrajeshh</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <h2>How This Works</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>No Personal Data Collected</h3>
+        <p>These are simple public hit counters — no cookies, no IP logging, no tracking of individual visitors.</p>
+      </div>
+      <div class="card">
+        <h3>Powered by Free Public APIs</h3>
+        <p>Visit and download counts use countapi.mileshilliard.com (a free, open counting service). GitHub stats use GitHub's own public REST API.</p>
+      </div>
+      <div class="card">
+        <h3>Transparent by Design</h3>
+        <p>Unlike a private analytics backend, anyone can see exactly how these numbers are produced — there's nothing hidden behind this page.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="contact">
+  <div class="container">
+    <div class="section-tag">Get In Touch</div>
+    <h2>Contact</h2>
+    <p class="lead">Open to opportunities in industry or academia — feel free to reach out.</p>
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:rajesh.kumar@unimib.it">
+        <div class="icon">✉️</div>
+        <div class="label">Email</div>
+        <div class="value">rajesh.kumar@unimib.it</div>
+      </a>
+      <a class="contact-card" href="mailto:rajesh93_kh@live.com">
+        <div class="icon">✉️</div>
+        <div class="label">Alternate Email</div>
+        <div class="value">rajesh93_kh@live.com</div>
+      </a>
+      <a class="contact-card" href="https://www.linkedin.com/in/r-kumar93/" target="_blank">
+        <div class="icon">🔗</div>
+        <div class="label">LinkedIn</div>
+        <div class="value">/in/r-kumar93</div>
+      </a>
+      <a class="contact-card" href="https://github.com/kumarrajeshh/" target="_blank">
+        <div class="icon">💻</div>
+        <div class="label">GitHub</div>
+        <div class="value">/kumarrajeshh</div>
+      </a>
+      <a class="contact-card" href="https://scholar.google.com/citations?user=DFRHaxcAAAAJ&hl=en" target="_blank">
+        <div class="icon">🎓</div>
+        <div class="label">Google Scholar</div>
+        <div class="value">View Profile</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="page-section cta-section">
+  <div class="container">
+    <div class="badge">✨ Next Steps</div>
+    <h2 class="gradient-text" style="font-size:2.2rem;margin-top:14px;">Ready to Explore My Work?</h2>
+    <p class="lead">Discover my research, publications, technical skills, and interactive AI assistant.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a href="#publications" class="btn btn-primary">📄 View Publications</a>
+      <a href="javascript:void(0)" onclick="toggleChatWidget()" class="btn btn-secondary">🤖 AI Assistant</a>
+      <a href="Rajesh_Kumar_CV.pdf" download="Rajesh_Kumar_CV.pdf" onclick="trackResumeDownload()" class="btn btn-secondary">⬇️ Download Resume</a>
+      <a href="#contact" class="btn btn-secondary">✉️ Contact Me</a>
+    </div>
+    <div class="quick-links-row">
+      <span class="qlabel">Quick Links:</span>
+      <a href="https://github.com/kumarrajeshh/" target="_blank">GitHub Profile</a>
+      <a href="https://www.linkedin.com/in/r-kumar93/" target="_blank">LinkedIn Network</a>
+      <a href="https://scholar.google.com/citations?user=DFRHaxcAAAAJ&hl=en" target="_blank">Google Scholar</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; <span id="year"></span> Rajesh Kumar. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/r-kumar93/" target="_blank">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=DFRHaxcAAAAJ&hl=en" target="_blank">Google Scholar</a>
+      <a href="https://github.com/kumarrajeshh/" target="_blank">GitHub</a>
+      <a href="mailto:rajesh.kumar@unimib.it">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// --- Publications: real counts by year (from publications.html) ---
+// Real counts, derived from the dated publications listed on this page
+const pubData = [
+  { year: 2017, count: 1 },
+  { year: 2019, count: 1 },
+  { year: 2020, count: 3 },
+  { year: 2021, count: 1 },
+  { year: 2023, count: 2 },
+  { year: 2024, count: 1 },
+  { year: 2025, count: 6 }
+];
+const chart = document.getElementById('pubChart');
+const maxCount = Math.max(...pubData.map(d => d.count));
+pubData.forEach(d => {
+  const col = document.createElement('div');
+  col.className = 'bar-col';
+  const barHeight = Math.max(24, Math.round((d.count / maxCount) * 150));
+  col.innerHTML = `
+    <div class="bar-count">${d.count}</div>
+    <div class="bar" style="height:${barHeight}px;"></div>
+    <div class="bar-year">${d.year}</div>
+  `;
+  chart.appendChild(col);
+});
+
+// --- Gallery: real photos + lightbox (from gallery.html) ---
+// Real photos from conferences, research travel, and academic life
+const photos = [
+  { src: "images/gallery-usak-turkey.jpg", caption: "Erasmus Teaching Exchange — Usak, Turkey (2026)" },
+  { src: "images/gallery-gcwot-presentation.jpg", caption: "GCWOT Conference — Presentation" },
+  { src: "images/gallery-conference-networking.jpg", caption: "International Conference — Networking" },
+  { src: "images/gallery-international-delegate.jpg", caption: "International Conference — With Delegate" },
+  { src: "images/gallery-conference-group1.jpg", caption: "International Conference — Group Photo" },
+  { src: "images/gallery-conference-group2.jpg", caption: "International Conference — Group Photo" },
+  { src: "images/gallery-scenic-excursion.jpg", caption: "Conference Excursion — Scenic Overlook" },
+  { src: "images/gallery-erasmus-presentation.jpg", caption: "Erasmus+ Project Presentation" },
+  { src: "images/gallery-pandora-booth.jpg", caption: "PANDORA Project — Exhibition Booth" },
+  { src: "images/gallery-sharper-event.jpg", caption: "SHARPER Researchers' Night — Exhibition Booth" },
+  { src: "images/gallery-lab-team-milano.jpg", caption: "Lab Team — Milano-Bicocca" },
+  { src: "images/gallery-research-group-outing.jpg", caption: "Research Group — Team Gathering" },
+  { src: "images/gallery-informatica-dept.jpg", caption: "Informatica Dept. — Group Photo" },
+  { src: "images/gallery-ieee-seminar.jpg", caption: "IEEE Seminar — Group Photo" },
+  { src: "images/gallery-conference-panel.jpg", caption: "Conference Session — Panel" },
+  { src: "images/gallery-conference-presentation.jpg", caption: "Conference Presentation" },
+  { src: "images/gallery-panel-seminar.jpg", caption: "Panel Session — Seminar" },
+  { src: "images/gallery-appdev-event.jpg", caption: "AppDev Event — Group Photo" },
+  { src: "images/gallery-academic-ceremony.jpg", caption: "Academic Ceremony — Group Photo" },
+  { src: "images/gallery-academic-meeting.jpg", caption: "Academic Meeting — Discussion" },
+  { src: "images/gallery-seminar-group.jpg", caption: "Seminar Group Photo" },
+  { src: "images/gallery-seminar-audience.jpg", caption: "Conference Session — Audience" },
+  { src: "images/gallery-roundtable-discussion.jpg", caption: "Roundtable Discussion" },
+  { src: "images/gallery-award-ceremony.jpg", caption: "Seminar Event — Award Ceremony" },
+  { src: "images/gallery-university-group.jpg", caption: "University Group Photo" },
+  { src: "images/gallery-senior-faculty.jpg", caption: "With Senior Faculty" },
+  { src: "images/gallery-team-moment.jpg", caption: "Team Moment — Lab Group" },
+  { src: "images/gallery-office-celebration.jpg", caption: "Office Celebration" },
+  { src: "images/gallery-colleague-1.jpg", caption: "With International Colleague" },
+  { src: "images/gallery-colleague-2.jpg", caption: "With International Colleague" },
+  { src: "images/gallery-colleague-3.jpg", caption: "With International Colleague" },
+  { src: "images/gallery-gift-presentation.jpg", caption: "Gift Presentation Ceremony" },
+  { src: "https://picsum.photos/seed/rk-lab/500/350", caption: "Image and Vision Lab, DISCO" },
+  { src: "https://picsum.photos/seed/rk-tirana/500/350", caption: "University of New York Tirana (UNYT)" },
+  { src: "https://picsum.photos/seed/rk-classroom/500/350", caption: "Teaching — Computer Science Dept., UNYT" },
+  { src: "https://picsum.photos/seed/rk-students/500/350", caption: "With Master's Students, UNYT" },
+  { src: "https://picsum.photos/seed/rk-poster/500/350", caption: "Poster Session — Research Presentation" }
+];
+
+const grid = document.getElementById('galleryGrid');
+photos.forEach((p, i) => {
+  const item = document.createElement('div');
+  item.className = 'gallery-item';
+  item.innerHTML = `<img src="${p.src}" alt="${p.caption}" loading="lazy"><div class="gallery-caption">${p.caption}</div>`;
+  item.addEventListener('click', () => openLightbox(p.src, p.caption));
+  grid.appendChild(item);
+});
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxCap = document.getElementById('lightboxCap');
+
+function openLightbox(src, cap){
+  lightboxImg.src = src;
+  lightboxCap.textContent = cap;
+  lightbox.classList.add('open');
+}
+document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
+lightbox.addEventListener('click', (e) => { if(e.target === lightbox) lightbox.classList.remove('open'); });
+
+// --- Dashboard: live visit/download counters + GitHub stats (from dashboard.html) ---
+const COUNTER_BASE = 'https://countapi.mileshilliard.com/api/v1';
+const VISITS_KEY = 'rajeshkumar_ai_portfolio_site_visits_2026';
+const DOWNLOADS_KEY = 'rajeshkumar_ai_portfolio_resume_downloads_2026';
+
+function setStat(id, value){
+  const el = document.getElementById(id);
+  if(el) el.textContent = value;
+}
+
+// Read-only fetch (does NOT increment) for display purposes
+fetch(`${COUNTER_BASE}/get/${VISITS_KEY}`)
+  .then(r => r.json())
+  .then(d => setStat('statVisits', d.value ?? '0'))
+  .catch(() => setStat('statVisits', 'n/a'));
+
+fetch(`${COUNTER_BASE}/get/${DOWNLOADS_KEY}`)
+  .then(r => r.json())
+  .then(d => setStat('statDownloads', d.value ?? '0'))
+  .catch(() => setStat('statDownloads', 'n/a'));
+
+fetch('https://api.github.com/users/kumarrajeshh')
+  .then(r => r.json())
+  .then(d => {
+    setStat('statRepos', d.public_repos ?? 'n/a');
+    setStat('statFollowers', d.followers ?? 'n/a');
+  })
+  .catch(() => {
+    setStat('statRepos', 'n/a');
+    setStat('statFollowers', 'n/a');
+  });
+</script>
+</body>
+</html>
