@@ -5,6 +5,7 @@
 <script>if(localStorage.getItem('rk-theme')==='light'){document.documentElement.classList.add('light');}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rajesh Kumar — Portfolio</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 <meta name="description" content="Portfolio of Dr. Rajesh Kumar, AI/ML Engineer & Researcher specializing in Computer Vision at University of Milano-Bicocca.">
 <meta property="og:title" content="Rajesh Kumar — AI/ML Engineer & Researcher">
 <meta property="og:description" content="AI/ML Engineer & Researcher specializing in Computer Vision, University of Milano-Bicocca.">
@@ -21,6 +22,7 @@
 </script>
 <link rel="stylesheet" href="style.css">
 <script src="chat-widget.js" defer></script>
+<script src="language.js" defer></script>
 </head>
 <body>
 
@@ -29,14 +31,47 @@
     <div class="logo">R<span>K</span></div>
     <ul class="nav-links">
       <li><a href="#home" class="active">Home</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="javascript:void(0)" onclick="toggleChatWidget()">AI Assistant</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li>
+<a href="#skills" data-lang="skills">
+Skills
+</a>
+</li>
+      <li>
+<a href="#about" data-lang="about">
+About
+</a>
+    <li>
+<a href="#publications" data-lang="publications">
+Publications
+</a>
+</li>
+      <li>
+<a href="#experience" data-lang="experience">
+Experience
+</a>
+</li>
+     <li>
+<a href="#achievements" data-lang="achievements">
+Achievements
+</a>
+</li>
+   <li>
+<a href="#gallery" data-lang="gallery">
+Gallery
+</a>
+</li>
+     <li>
+<a href="javascript:void(0)" 
+onclick="toggleChatWidget()" 
+data-lang="assistant">
+AI Assistant
+</a>
+</li>
+    <li>
+<a href="#contact" data-lang="contact">
+Contact
+</a>
+</li>
       <li class="nav-dropdown">
         <a href="javascript:void(0)" id="moreMenuTrigger" onclick="toggleMoreMenu(event)">More ▾</a>
         <div class="dropdown-menu" id="moreMenu">
@@ -47,6 +82,40 @@
       </li>
     </ul>
   </nav>
+  <div id="languageSwitcher">
+
+<button id="langBtn">
+🌐 EN
+</button>
+
+
+<div id="languageMenu">
+
+<button onclick="changeLanguage('en')">
+🇬🇧 English
+</button>
+
+
+<button onclick="changeLanguage('it')">
+🇮🇹 Italiano
+</button>
+
+
+<button onclick="changeLanguage('de')">
+🇩🇪 Deutsch
+</button>
+<button onclick="changeLanguage('ur')">
+🇵🇰 اردو
+</button>
+
+
+<button onclick="changeLanguage('hi')">
+🇮🇳 हिन्दी
+</button>
+
+</div>
+
+</div>
 </header>
 
 <section class="hero-pro" id="home">
@@ -91,16 +160,23 @@
     <div class="hero-flex">
       <div class="hero-left">
         <div class="badge">Open to Opportunities · Milano, Italy / Europe</div>
-        <h1 class="gradient-text">Rajesh Kumar, Ph.D, SMIEEE</h1>
-        <div class="role-tag">AI/ML Engineer & Researcher</div>
+        <h1 class="gradient-text" data-lang="name">
+Rajesh Kumar, Ph.D, SMIEEE
+</h1>
+       <div class="role-tag" data-lang="role">
+AI/ML Engineer & Researcher
+</div>
         <div class="tags" style="margin-bottom:18px;">
-          <span class="tag" style="color:var(--accent);font-weight:700;border-color:var(--accent);">📄 Publications 20+</span>
-        </div>
-        <p class="lead">
-          Specializing in computer vision, deep learning, and AI-driven engineering solutions. PhD in Computer
-          Science (University of Palermo); currently building and researching applied AI/ML systems at the
-          Image and Vision Lab, DISCO, University of Milano-Bicocca.
-        </p>
+  <span 
+    class="tag" 
+    data-lang="publicationsCount"
+    style="color:var(--accent);font-weight:700;border-color:var(--accent);">
+    📄 Publications 25+
+  </span>
+</div>
+       <p class="lead" data-lang="intro">
+Specializing in computer vision, deep learning, and AI-driven engineering solutions. PhD in Computer Science (University of Palermo); currently building and researching applied AI/ML systems at the Image and Vision Lab, DISCO, University of Milano-Bicocca.
+</p>
         <div class="tags">
           <span class="tag">Python</span>
           <span class="tag">PyTorch / TensorFlow</span>
@@ -110,8 +186,22 @@
           <span class="tag">C++</span>
         </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="Rajesh_Kumar_CV.pdf" download="Rajesh_Kumar_CV.pdf" onclick="trackResumeDownload()">Download CV ↓</a>
-          <a class="btn btn-secondary" href="#publications">View Publications</a>
+         <a class="btn btn-primary"
+href="Rajesh_Kumar_CV.pdf"
+download="Rajesh_Kumar_CV.pdf"
+onclick="trackResumeDownload()"
+data-lang="download">
+
+Download CV ↓
+
+</a>
+         <a class="btn btn-secondary"
+href="#publications"
+data-lang="viewPublications">
+
+View Publications
+
+</a>
           <a class="btn btn-secondary" href="#contact">Contact</a>
         </div>
       </div>
@@ -126,8 +216,8 @@
         <div class="sub">AI/ML Engineer & Researcher — Milano-Bicocca, Italy</div>
         <div class="mini-stat-row"><span class="m-label">Education</span><span class="m-value">PhD, Univ. of Palermo</span></div>
         <div class="mini-stat-row"><span class="m-label">Specialization</span><span class="m-value">Computer Vision & AI</span></div>
-        <div class="mini-stat-row"><span class="m-label">Publications</span><span class="m-value">20+</span></div>
-        <div class="mini-stat-row"><span class="m-label">Membership</span><span class="m-value">SMIEEE</span></div>
+        <div class="mini-stat-row"><span class="m-label">Publications</span><span class="m-value">25+</span></div>
+        <div class="mini-stat-row"><span class="m-label">Membership</span><span class="m-value">SMIEEE, ELLIS</span></div>
         <div class="profile-social">
           <a href="https://www.linkedin.com/in/r-kumar93/" target="_blank">LinkedIn</a>
           <a href="https://scholar.google.com/citations?user=DFRHaxcAAAAJ&hl=en" target="_blank">Scholar</a>
@@ -264,7 +354,7 @@
     </p>
     <div class="stats">
       <div class="stat"><div class="num">PhD</div><div class="label">Univ. of Palermo</div></div>
-      <div class="stat"><div class="num">20+</div><div class="label">Publications</div></div>
+      <div class="stat"><div class="num">25+</div><div class="label">Publications</div></div>
       <div class="stat"><div class="num">6</div><div class="label">Int'l Conferences</div></div>
       <div class="stat"><div class="num">25</div><div class="label">Countries Visited</div></div>
     </div>
@@ -362,7 +452,7 @@
       <div class="t-item">
         <div class="t-year">Ongoing</div>
         <h4>Research & Publications</h4>
-        <p>20+ publications spanning computer vision, deep learning, facial expression recognition, and applied ML.</p>
+        <p>25+ publications spanning computer vision, deep learning, facial expression recognition, and applied ML.</p>
       </div>
     </div>
   </div>
@@ -379,7 +469,7 @@
         <p>Presented research at conferences in the UK, Canada, Germany, France, Spain, and UAE.</p>
       </div>
       <div class="card">
-        <h3>20+ Publications</h3>
+        <h3>25+ Publications</h3>
         <p>Peer-reviewed and under-review work spanning computer vision, deep learning, and applied ML.</p>
       </div>
       <div class="card">
@@ -399,6 +489,7 @@
     <h2>Professional Memberships</h2>
     <ul class="list-clean">
       <li><strong>Senior Member</strong> — Institute of Electrical and Electronics Engineers (SMIEEE)</li>
+	  <li><strong>Member</strong> — European Laboratory for Learning and Intelligent Systems (ELLIS)</li>
       <li><strong>Lifetime Member</strong> — Pakistan Engineering Council (PEC)</li>
     </ul>
   </div>

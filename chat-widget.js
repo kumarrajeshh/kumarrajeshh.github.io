@@ -10,7 +10,7 @@
     { keywords: ['education', 'phd', 'degree', 'university', 'study', 'studied'],
       answer: "I completed my PhD in Computer Science at the University of Palermo, specializing in machine learning and computer vision." },
     { keywords: ['publication', 'paper', 'papers', 'journal', 'article'],
-      answer: "I've authored 20+ publications spanning computer vision, deep learning, and applied ML. See the full list on the Publications page, or my Google Scholar profile." },
+      answer: "I've authored 25+ publications spanning computer vision, deep learning, and applied ML. See the full list on the Publications page, or my Google Scholar profile." },
     { keywords: ['skill', 'tool', 'tech', 'stack', 'python', 'programming'],
       answer: "My technical toolkit includes Python (NumPy, Pandas, Matplotlib, OpenCV, Keras, TensorFlow/PyTorch), SQL, C++, and JavaScript, plus data analysis, MLOps (Docker, FastAPI), and model optimization. See the Skills page for the full breakdown." },
     { keywords: ['contact', 'email', 'reach', 'hire', 'job'],
